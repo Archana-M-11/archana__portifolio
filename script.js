@@ -70,25 +70,26 @@ document.querySelector('.navbar-brand')?.addEventListener('click', e => {
   if (clicks === 3) { document.getElementById('easterEgg')?.classList.add('active'); clicks = 0; }
   clickTimer = setTimeout(() => clicks = 0, 1000);
 });
-
-// Generic reveal-on-scroll for cards, timeline items, badges, etc.
+// Generic reveal-on-scroll (replays every time)
 const revealElements = document.querySelectorAll('.reveal');
 const revealObserver = new IntersectionObserver(entries => {
   entries.forEach(entry => {
     if (entry.isIntersecting) {
       entry.target.classList.add('shown');
-      revealObserver.unobserve(entry.target);
+    } else {
+      entry.target.classList.remove('shown');
     }
   });
 }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
 revealElements.forEach(el => revealObserver.observe(el));
 
-// Section-title / slide-meta fade-in
+// Section-title / slide-meta fade-in (replays every time)
 const fadeSecObserver = new IntersectionObserver(entries => {
   entries.forEach(e => {
     if (e.isIntersecting) {
       e.target.classList.add('visible');
-      fadeSecObserver.unobserve(e.target);
+    } else {
+      e.target.classList.remove('visible');
     }
   });
 }, { threshold: 0.15 });
