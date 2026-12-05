@@ -1255,3 +1255,47 @@ section#about .about-teaser {
   }
   .hero-inner { align-items: center; }
 }
+
+/* ══════════════════════════════════════════════════════════════
+   HERO IMAGE — SAME LOOK IN BOTH THEMES (desktop + mobile)
+   ══════════════════════════════════════════════════════════════ */
+html[data-theme] .hero-photo {
+  object-fit: contain;
+  object-position: center bottom;
+  border: none;
+  filter: drop-shadow(0 18px 30px rgba(0,0,0,.30));
+  position: relative;
+  z-index: 1;
+}
+html[data-theme] .hero-photo-frame { display: none; }
+
+/* soft glow behind the image in dark theme (light already has one) */
+html[data-theme="dark"] .hero-photo-col::before {
+  content: '';
+  position: absolute;
+  inset: 8% 0 0 8%;
+  background: radial-gradient(circle, rgba(143,163,214,.28), transparent 70%);
+  z-index: 0;
+}
+
+@media (max-width: 600px) {
+  html[data-theme] .hero-inner { align-items: center; }
+  html[data-theme] .hero-text {
+    flex: 0 0 52%;
+    max-width: 52%;
+    position: relative;
+    z-index: 2;
+  }
+  html[data-theme] .hero-photo-col {
+    flex: 0 0 48%;
+    max-width: 48%;
+    height: auto;
+    overflow: visible;
+  }
+  html[data-theme] .hero-photo {
+    width: 125%;
+    max-width: none;
+    height: auto;
+    margin-left: -25%;
+  }
+}
