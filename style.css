@@ -198,6 +198,22 @@ nav.navbar {
   .hero{ padding-top:120px; }
   .theme-toggle-btn { margin: .6rem 0 0; }
 }
+/* ── HERO: remove extra top space on mobile ── */
+@media (max-width: 991px) {
+  .hero {
+    min-height: auto;
+    padding-top: calc(var(--nav-h) + 1rem);
+    padding-bottom: 1.5rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero {
+    padding-top: calc(var(--nav-h) + .6rem);
+    padding-bottom: 1rem;
+  }
+  html[data-theme="light"] .hero-inner { align-items: center; }
+}
 
 /* ════════════════════════════════
    HERO
