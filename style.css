@@ -198,21 +198,18 @@ nav.navbar {
   .hero{ padding-top:120px; }
   .theme-toggle-btn { margin: .6rem 0 0; }
 }
-/* ── HERO: remove extra top space on mobile ── */
-@media (max-width: 991px) {
-  .hero {
-    min-height: auto;
-    padding-top: calc(var(--nav-h) + 1rem);
-    padding-bottom: 1.5rem;
-  }
-}
 
+/* FIX: Mobile hero top spacing */
 @media (max-width: 600px) {
   .hero {
-    padding-top: calc(var(--nav-h) + .6rem);
-    padding-bottom: 1rem;
+    min-height: auto;
+    padding-top: 1.5rem;
+    padding-bottom: 1.5rem;
   }
-  html[data-theme="light"] .hero-inner { align-items: center; }
+
+  .hero-inner {
+    align-items: center;
+  }
 }
 
 /* ════════════════════════════════
@@ -1168,7 +1165,7 @@ footer { background:var(--surface-b); color: var(--surface-b-text); text-align:c
   .section-title { font-size: clamp(1.7rem, 7vw, 2.2rem); margin-bottom: .8rem; }
   .section-sub { margin-bottom: 1.6rem; font-size: .85rem; }
 
-  .hero { padding-top: 110px; padding-bottom: 2rem; }
+  .hero {   padding-top: 1.5rem; padding-bottom: 1.5rem; }
   .hero-inner { flex-direction: row; align-items: center; gap: .8rem; }
   .hero-text { flex: 0 0 50%; max-width: 50%; }
   .hero-photo-col { flex: 0 0 46%; max-width: 46%; height: 260px; }
