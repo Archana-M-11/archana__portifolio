@@ -195,21 +195,7 @@ nav.navbar {
       box-shadow:none;
       margin-left:1rem;
   }
-  .hero{ padding-top:120px; }
   .theme-toggle-btn { margin: .6rem 0 0; }
-}
-
-/* FIX: Mobile hero top spacing */
-@media (max-width: 600px) {
-  .hero {
-    min-height: auto;
-    padding-top: 1.5rem;
-    padding-bottom: 1.5rem;
-  }
-
-  .hero-inner {
-    align-items: center;
-  }
 }
 
 /* ════════════════════════════════
@@ -363,6 +349,10 @@ html[data-theme="dark"] .hero-photo { filter: grayscale(.25) contrast(1.05) brig
 .hero-role i { font-size: clamp(1.4rem, 3vw, 2rem); color: var(--navy); }
 .hero-role-text { font-family: 'Caveat', cursive; font-size: clamp(1.6rem, 3.4vw, 2.4rem); color: var(--navy); }
 
+.hero-socials { display: flex; gap: 1.1rem; margin-top: 1.8rem; }
+.hero-socials a { color: var(--surface-a-text); font-size: 1.15rem; opacity: .8; transition: .25s; }
+.hero-socials a:hover { color: var(--navy); opacity: 1; transform: translateY(-2px); }
+
 .doodle { position: absolute; color: var(--navy); opacity: .7; z-index: 2; }
 .d1 { top: 6%; right: 2%; font-size: 1.8rem; }
 .d2 { top: 38%; left: -4%; font-size: 2rem; transform: rotate(-15deg); }
@@ -500,43 +490,6 @@ section.surface-b .section-title { color: var(--surface-b-text); }
 section.surface-b .section-title .accent-mark { color: var(--navy-soft); }
 .section-sub { color: var(--muted-a); font-size: .95rem; margin-bottom: 2.4rem; max-width: 520px; }
 section.surface-b .section-sub { color: var(--muted-b); }
-
-
-/* ── ABOUT: new fonts + fun chips ── */
-section#about .about-teaser {
-  font-family: 'Playfair Display', serif;
-  font-style: italic;
-  font-weight: 50;
-  font-size: clamp(0.05rem, 1.5vw, 1.2rem);
-  line-height: 1.7;
-  color: var(--surface-b-text);
-  opacity: .92;
-}
-
-section#about .about-full-content.revealed { max-height: 1000px; }
-section#about .about-full-content p {
-  font-family: 'Plus Jakarta Sans', sans-serif;
-  font-size: .95rem;
-  line-height: 1.85;
-  color: var(--muted-b);
-  border-top: none;
-  padding-top: .8rem;
-}
-section#about .about-full-content p:first-child {
-  border-top: 1px solid var(--line);
-  padding-top: 1.4rem;
-}
-section#about .about-full-content strong { color: var(--navy-soft); }
-
-@media (max-width: 900px) {
-  section#about .about-full-content.revealed { max-height: 1800px; }
-}
-@media (max-width: 600px) {
-  section#about .about-teaser { font-size: .82rem; line-height: 1.55; }
-  .about-chips { gap: .3rem; margin-bottom: .9rem; }
-  .about-chips span { font-size: .6rem; padding: .25rem .55rem; }
-  section#about .about-full-content p { font-size: .72rem; line-height: 1.6; }
-}
 
 /* ── ABOUT ── */
 .about-grid {
@@ -1165,7 +1118,6 @@ footer { background:var(--surface-b); color: var(--surface-b-text); text-align:c
   .section-title { font-size: clamp(1.7rem, 7vw, 2.2rem); margin-bottom: .8rem; }
   .section-sub { margin-bottom: 1.6rem; font-size: .85rem; }
 
-  .hero {   padding-top: 1.5rem; padding-bottom: 1.5rem; min-height: auto; }
   .hero-inner { flex-direction: row; align-items: center; gap: .8rem; }
   .hero-text { flex: 0 0 50%; max-width: 50%; }
   .hero-photo-col { flex: 0 0 46%; max-width: 46%; height: 260px; }
@@ -1241,7 +1193,7 @@ html[data-theme="light"] .beyond-right { background: rgba(255,255,255,.35); }
 
 /* ── HERO IMAGE: bigger + preserved on phone (light theme) ── */
 @media (max-width: 600px) {
-  html[data-theme="light"] .hero-inner { align-items: flex-end; }
+  html[data-theme="light"] .hero-inner { align-items: center; }
   html[data-theme="light"] .hero-text { flex: 0 0 52%; max-width: 52%; position: relative; z-index: 2; }
   html[data-theme="light"] .hero-photo-col {
     flex: 0 0 48%;
@@ -1256,4 +1208,50 @@ html[data-theme="light"] .beyond-right { background: rgba(255,255,255,.35); }
     margin-left: -25%;
     object-fit: contain;
   }
+}
+
+
+/* ══════════════════════════════════════════════════════════════
+   ABOUT: fonts + chips (fixed values)
+   ══════════════════════════════════════════════════════════════ */
+section#about .about-teaser {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-weight: 500;
+  font-size: clamp(1rem, 1.6vw, 1.3rem);
+  line-height: 1.7;
+  color: var(--surface-b-text);
+  opacity: .92;
+}
+.about-chips { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1.4rem; }
+.about-chips span {
+  border: 1px solid var(--line);
+  color: var(--navy-soft);
+  padding: .35rem .8rem;
+  border-radius: 999px;
+  font-size: .74rem;
+  font-weight: 700;
+  transition: .25s;
+}
+.about-chips span:hover { background: var(--navy-soft); color: #0a0b0e; transform: translateY(-2px); }
+
+/* ══════════════════════════════════════════════════════════════
+   HERO SPACING — FINAL (keep this block LAST)
+   Navbar is fixed (68px), so hero must start BELOW it, with a
+   small comfortable gap — not hidden, not a big empty space.
+   ══════════════════════════════════════════════════════════════ */
+@media (max-width: 991px) {
+  .hero {
+    min-height: auto;
+    padding-top: calc(var(--nav-h) + 1.4rem);
+    padding-bottom: 2rem;
+  }
+}
+@media (max-width: 600px) {
+  .hero {
+    min-height: auto;
+    padding-top: calc(var(--nav-h) + 1.2rem);
+    padding-bottom: 1.6rem;
+  }
+  .hero-inner { align-items: center; }
 }
