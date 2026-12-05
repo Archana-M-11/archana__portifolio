@@ -17,7 +17,7 @@
 
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Lora:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -66,23 +66,27 @@
   <span class="hero-watermark display">Python&nbsp;Dev</span>
   <div class="hero-inner">
     <div class="hero-text">
-      <h3 class="display">Hey 👋</h>
-      <h4 class="display">Archana M <span class="accent-mark">*</span></h4>
-      <div class="hero-role-line">
-        <span class="hero-role-accent script">Software</span>
-        <span class="hero-role-word">Developer</span>
+      <p class="hero-hi">Hi, I'm <span class="hi-line"></span></p>
+      <h1 class="hero-name">Archana M <span class="spark">✦</span></h1>
+
+      <div class="hero-role">
+        <span class="hero-role-text">Python Developer</span>
       </div>
-      <p class="hero-desc lead">
-        "Once a master at avoiding code; now obsessed with engineering its potential
+
+      <p class="hero-desc">
+        The one who once escaped the world of computers, coding, and technology...
       </p>
+
       <div class="hero-cta">
-        <a href="#projects" class="btn-primary-grad"><i class="fas fa-rocket"></i> View Projects</a>
-        <a href="#contact" class="btn-ghost"><i class="fas fa-paper-plane"></i> Hire Me</a>
+        <a href="#projects" class="btn-primary-grad">View Projects <i class="fas fa-arrow-up" style="transform:rotate(45deg)"></i></a>
+        <a href="#contact" class="btn-ghost">Contact Me <i class="far fa-envelope"></i></a>
       </div>
+ 
     </div>
 
     <div class="hero-photo-col">
-      <div class="hero-photo-frame"></div>
+      <i class="fas fa-code doodle d1"></i>
+      <i class="far fa-paper-plane doodle d2"></i>
       <img src="image.jpeg" alt="Archana M" class="hero-photo">
     </div>
   </div>
@@ -94,33 +98,43 @@
     <div class="slide-meta fade-section"><span class="dots">•••</span><span class="meta-label">Python Developer</span><span class="meta-name">Archana M</span></div>
     <h2 class="section-title display fade-section">About Me <span class="accent-mark">*</span></h2>
     <div class="about-grid">
-      <div class="reveal">
-        <p class="about-script script">Introduction</p>
-        <p class="about-arrow"><i class="fas fa-arrow-right"></i></p>
-      </div>
+      <div class="about-img-wrap">
+      <img src="Focused_Laptop_Work_Sticker.png" alt="Archana illustration" class="about-img">
+    </div>
       <div class="reveal" style="transition-delay:.1s">
-       <p class="about-teaser script">
-  As a Computer Science graduate, my journey began not with a love for coding, but with a path I never expected to take. Coming from a different background, technology was unfamiliar at first. But as I explored it, curiosity grew—and coding slowly became something I genuinely enjoyed building with.
-</p>
-        <button class="read-more-btn" id="readMoreBtn">
-          <i class="fas fa-book-open" style="font-size:.8rem;"></i> CLICK TO KNOW ME
-        </button>
-        <div class="about-full-content" id="aboutFullContent">
-          <p>
-  I’m <strong>Archana M</strong>, a <strong>Cse '26 </strong> graduate from
-  <strong>Palakkad, Kerala</strong>, with a <strong>9.33 CGPA</strong> and a strong
-  focus on <strong>Python Full Stack Development</strong>. I work with
-  <strong>Python, Django, REST APIs, PostgreSQL, SQL, and React</strong>, building
-  practical web applications with a focus on clean and reliable backend systems.
+       <p class="about-teaser">
+ 
+As a Computer Science graduate, my journey began not with a love for coding, but with a path I never expected to take. Coming from a different background, technology was unfamiliar at first. But as I explored it, curiosity grew and coding slowly became something I genuinely enjoyed building with.
 </p>
 
-<p>
-  Alongside web development, I’ve been exploring
-  <strong>AI, RAG, LangChain, LangGraph, and LLM-based applications</strong>,
-  which has grown my interest in building intelligent and useful software.
-  I enjoy learning by building, solving problems, and turning ideas into working applications.
-</p>
-        </div>
+<button class="read-more-btn" id="readMoreBtn">
+  <i class="fas fa-book-open" style="font-size:.8rem;"></i> CLICK TO KNOW ME
+</button>
+
+<div class="about-full-content" id="aboutFullContent">
+    <p>
+    I'm <strong>Archana M</strong>, a <strong>CSE '26</strong> graduate from
+    <strong>Palakkad, Kerala</strong>, with a <strong>9.33 CGPA</strong> and a strong
+    focus on <strong>Python backend development</strong>. I work with
+    <strong>Python, Django, Django REST Framework and FastAPI</strong>, building
+    clean, reliable REST APIs backed by well-designed databases such as
+    <strong>PostgreSQL</strong>.
+  </p>
+
+  <p>
+    I'm particularly interested in applying AI to real software problems. I work with
+    <strong>LangChain, LangGraph and RAG</strong> to build LLM-powered applications,
+    with a focus on making them dependable through grounded answers, validated outputs
+    and sound system design.
+  </p>
+
+  <p>
+    I'm comfortable working in team workflows with <strong>Git</strong>, and I learn
+    best by building. I'm looking for a fresher role as a
+    <strong>Python Developer</strong> where I can contribute to production systems
+    and keep growing. I speak <strong>English, Malayalam, Hindi and Tamil</strong>.
+  </p>
+</div>
       </div>
     </div>
   </div>
@@ -174,6 +188,15 @@
             <p>Agentic AI interview automation with voice-enabled candidate interaction, resume parsing, anti-cheating monitoring, and LLM-based response evaluation.</p>
             <div class="cf-tags"><span>Django</span><span>Groq API</span><span>SQLite</span></div>
             <a href="https://github.com/Archana-M-11/IntelliHire--Agenti-AI-based-Interiew-Automation" target="_blank" class="cf-link"><i class="fab fa-github"></i> View on GitHub</a>
+          </div>
+        </div>
+        <div class="cf-card">
+          <div class="cf-thumb hue-2"><span class="cf-badge">AI News</span><i class="fas fa-newspaper"></i></div>
+          <div class="cf-body">
+            <h3>TechPulse</h3>
+            <p>AI-powered tech news aggregator that collects from Hacker News, RSS feeds and GitHub, removes duplicates, categorizes stories, and shows short point-wise AI summaries in a React dashboard.</p>
+            <div class="cf-tags"><span>FastAPI</span><span>React</span><span>PostgreSQL</span><span>Gemini API</span></div>
+            <a href="https://github.com/Archana-M-11/techPulse" target="_blank" class="cf-link"><i class="fab fa-github"></i> View on GitHub</a>
           </div>
         </div>
 
@@ -253,9 +276,16 @@
           <h3>AI Development Trainee</h3>
           <p class="timeline-org">Xminds Infotech Pvt. Ltd. · Remote</p>
           <ul>
-            <li>Participating in structured training on AI, LangChain, Retrieval-Augmented Generation (RAG), and AI Agents.</li>
-            <li>Building LLM-powered applications through hands-on assignments and project-based learning.</li>
-          </ul>
+            <li> Enhanced backend REST APIs and wrote database migrations in team projects using Python and Git-based workflows. 
+            <li>
+              Contributed to production-style features alongside the team.
+            </li> 
+            </li>
+            <li>
+              Trained in Python backend development, LangChain and Retrieval-Augmented Generation (RAG), applying them in project 
+            work.
+            </li>
+            </ul>
         </div>
       </div>
       <div class="timeline-item reveal" style="transition-delay:.12s">
@@ -354,6 +384,9 @@
       <div class="beyond-right reveal" style="transition-delay:.1s">
         <p>Outside tech, I enjoy music and cultural activities. Participating in School Kalolsavam helped me build confidence, improve communication, and become comfortable expressing my ideas publicly.</p>
       </div>
+      <div class="beyond-img-wrap">
+      <img src="Anime_Singer_with_Purple_Musical_Accents.png" alt="Archana singing" class="beyond-img">
+    </div>
     </div>
   </div>
 </section>
@@ -367,121 +400,80 @@
     <p class="section-sub fade-section">Click a category to explore the tools.</p>
 
     <div class="matrix-box reveal">
-      <!-- Sidebar tabs -->
-      <div class="matrix-sidebar">
-        <button class="matrix-tab active" data-pane="pane-lang">Languages</button>
-        <button class="matrix-tab" data-pane="pane-web">Web &amp; Frameworks</button>
-        <button class="matrix-tab" data-pane="pane-db">Databases</button>
-        <button class="matrix-tab" data-pane="pane-ai">AI</button>
-        <button class="matrix-tab" data-pane="pane-tools">Tools</button>
-        <button class="matrix-tab" data-pane="pane-core">Core Concepts</button>
-      </div>
+  <!-- Sidebar tabs -->
+  <div class="matrix-sidebar">
+    <button class="matrix-tab active" data-pane="pane-lang">Languages</button>
+    <button class="matrix-tab" data-pane="pane-backend">Backend</button>
+    <button class="matrix-tab" data-pane="pane-frontend">Frontend</button>
+    <button class="matrix-tab" data-pane="pane-ai">AI / LLM</button>
+    <button class="matrix-tab" data-pane="pane-db">Databases</button>
+    <button class="matrix-tab" data-pane="pane-tools">Tools</button>
+    <button class="matrix-tab" data-pane="pane-core">Core</button>
+  </div>
 
-      <!-- Content panels -->
-      <div class="matrix-content">
+  <!-- Content panels -->
+  <div class="matrix-content">
 
-        <div id="pane-lang" class="content-panel active">
-          <h3 class="panel-title">Languages</h3>
-          <div class="tool-item">
-            <span class="tool-name">Python</span>
-          </div>
-          <div class="tool-item">
-            <span class="tool-name">JavaScript</span>
-          </div>
-        </div>
-
-        <div id="pane-web" class="content-panel">
-          <h3 class="panel-title">Web &amp; Frameworks</h3>
-          <div class="tool-item">
-            <span class="tool-name">FastAPI</span>
-          </div>
-          <div class="tool-item">
-            <span class="tool-name">Django</span>
-          </div>
-          <div class="tool-item">
-            <span class="tool-name">React</span>
-          </div>
-          <div class="tool-item">
-            <span class="tool-name">REST APIs</span>
-          </div>
-          <div class="tool-item">
-            <span class="tool-name">HTML · CSS · Bootstrap</span>
-          </div>
-          <div class="tool-item">
-            <span class="tool-name">Streamlit</span>
-           </div>
-        </div>
-
-        <div id="pane-db" class="content-panel">
-          <h3 class="panel-title">Databases</h3>
-          <div class="tool-item">
-            <span class="tool-name">PostgreSQL</span>
-           </div>
-          <div class="tool-item">
-            <span class="tool-name">MongoDB</span>
-           </div>
-          <div class="tool-item">
-            <span class="tool-name">SQLite</span>
-            </div>
-          <div class="tool-item">
-            <span class="tool-name">ChromaDB</span>
-            </div>
-        </div>
-
-        <div id="pane-ai" class="content-panel">
-          <h3 class="panel-title">AI</h3>
-          <div class="tool-item">
-            <span class="tool-name">LangChain &amp; LangGraph</span>
-             </div>
-          <div class="tool-item">
-            <span class="tool-name">RAG</span>
-             </div>
-          <div class="tool-item">
-            <span class="tool-name">LLM Integration</span>
-        </div>
-          <div class="tool-item">
-            <span class="tool-name">CrewAI</span>
-              </div>
-        </div>
-
-        <div id="pane-tools" class="content-panel">
-          <h3 class="panel-title">Tools</h3>
-          <div class="tool-item">
-            <span class="tool-name">Git &amp; GitHub</span>
-           </div>
-          <div class="tool-item">
-            <span class="tool-name">Docker</span>
-          </div>
-          <div class="tool-item">
-            <span class="tool-name">Postman</span>
-          </div>
-          <div class="tool-item">
-            <span class="tool-name">VS Code</span>
-          </div>
-          <div class="tool-item">
-            <span class="tool-name">Render &amp; Vercel</span>
-          </div>
-        </div>
-
-
-        <div id="pane-core" class="content-panel">
-          <h3 class="panel-title">Core Concepts</h3>
-          <div class="tool-item">
-            <span class="tool-name">DSA</span>
-          </div>
-          <div class="tool-item">
-            <span class="tool-name">OOPs</span>
-          </div>
-          <div class="tool-item">
-            <span class="tool-name">DBMS</span>
-          </div>
-          <div class="tool-item">
-            <span class="tool-name">SDLC</span>
-          </div>
-        </div>
-
-      </div>
+    <div id="pane-lang" class="content-panel active">
+      <h3 class="panel-title">Languages</h3>
+      <div class="tool-item"><span class="tool-name">Python</span></div>
+      <div class="tool-item"><span class="tool-name">JavaScript</span></div>
+      <div class="tool-item"><span class="tool-name">SQL</span></div>
     </div>
+
+    <div id="pane-backend" class="content-panel">
+      <h3 class="panel-title">Backend</h3>
+      <div class="tool-item"><span class="tool-name">Django</span></div>
+      <div class="tool-item"><span class="tool-name">Django REST Framework</span></div>
+      <div class="tool-item"><span class="tool-name">FastAPI</span></div>
+      <div class="tool-item"><span class="tool-name">REST API Design</span></div>
+      <div class="tool-item"><span class="tool-name">Session-based Authentication</span></div>
+    </div>
+
+    <div id="pane-frontend" class="content-panel">
+      <h3 class="panel-title">Frontend</h3>
+      <div class="tool-item"><span class="tool-name">React</span></div>
+      <div class="tool-item"><span class="tool-name">HTML · CSS · Bootstrap</span></div>
+      <div class="tool-item"><span class="tool-name">Streamlit</span></div>
+    </div>
+
+    <div id="pane-ai" class="content-panel">
+      <h3 class="panel-title">AI / LLM</h3>
+      <div class="tool-item"><span class="tool-name">LangChain &amp; LangGraph</span></div>
+      <div class="tool-item"><span class="tool-name">RAG</span></div>
+      <div class="tool-item"><span class="tool-name">LLM Integration (Groq, Gemini, OpenAI)</span></div>
+      <div class="tool-item"><span class="tool-name">Prompt Engineering</span></div>
+      <div class="tool-item"><span class="tool-name">Vector Search</span></div>
+    </div>
+
+    <div id="pane-db" class="content-panel">
+      <h3 class="panel-title">Databases</h3>
+      <div class="tool-item"><span class="tool-name">PostgreSQL</span></div>
+      <div class="tool-item"><span class="tool-name">MongoDB</span></div>
+      <div class="tool-item"><span class="tool-name">SQLite</span></div>
+      <div class="tool-item"><span class="tool-name">ChromaDB</span></div>
+      <div class="tool-item"><span class="tool-name">Redis</span></div>
+    </div>
+
+    <div id="pane-tools" class="content-panel">
+      <h3 class="panel-title">Tools</h3>
+      <div class="tool-item"><span class="tool-name">Git &amp; GitHub</span></div>
+      <div class="tool-item"><span class="tool-name">Docker</span></div>
+      <div class="tool-item"><span class="tool-name">Postman</span></div>
+      <div class="tool-item"><span class="tool-name">VS Code</span></div>
+      <div class="tool-item"><span class="tool-name">Render &amp; Vercel</span></div>
+      <div class="tool-item"><span class="tool-name">AWS</span> <span class="tool-details">· currently learning</span></div>
+    </div>
+
+    <div id="pane-core" class="content-panel">
+      <h3 class="panel-title">Core Concepts</h3>
+      <div class="tool-item"><span class="tool-name">Data Structures &amp; Algorithms</span></div>
+      <div class="tool-item"><span class="tool-name">OOP</span></div>
+      <div class="tool-item"><span class="tool-name">DBMS</span></div>
+    </div>
+
+  </div>
+</div>
   </div>
 </section>
 

@@ -252,3 +252,45 @@ document.querySelectorAll('.fade-section').forEach(i => fadeSecObserver.observe(
 
   window.addEventListener('load', () => adjustSlider(btnBefore));
 })();
+// ── Slide-in from top (scroll DOWN only) — reusable ──
+function slideFromTop(wrapSelector, sectionId) {
+  const wrap = document.querySelector(wrapSelector);
+  const section = document.getElementById(sectionId);
+  if (!wrap || !section) return;
+
+  let current = 0;
+  let target = 0;
+
+  function calcTarget() {
+    const top = section.getBoundingClientRect().top;
+    const vh = window.innerHeight;
+
+    if (top > vh) {          // section is below screen -> reset for next time
+      target = 0;
+      current = 0;
+      return;
+    }
+
+    const start = vh * 0.95;
+    const end   = vh * 0.15;
+    const p = Math.min(1, Math.max(0, (start - top) / (start - end)));
+    target = Math.max(target, p);   // forward only
+  }
+
+  function render() {
+    calcTarget();
+    current += (target - current) * 0.07;
+    if (Math.abs(target - current) < 0.001) current = target;
+
+    const eased = 1 - Math.pow(1 - current, 3);
+    const dist = window.innerWidth < 900 ? 220 : 420;
+    wrap.style.transform = `translateY(${-(1 - eased) * dist}px) scale(${0.9 + eased * 0.1})`;
+    wrap.style.opacity = eased;
+
+    requestAnimationFrame(render);
+  }
+  render();
+}
+
+slideFromTop('.about-img-wrap', 'about');
+slideFromTop('.beyond-img-wrap', 'beyond-tech');
